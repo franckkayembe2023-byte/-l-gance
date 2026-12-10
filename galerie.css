@@ -1,0 +1,16 @@
+body{
+  background-color: yellowgreen;
+}
+
+img{
+  width: 260px; height: 200px;
+  border-radius: 14px;
+  gap: 15px;
+  object-fit:cover;
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+}
+footer{
+  text-align:center;
+  background-color: deepskyblue;
+}

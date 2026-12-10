@@ -1,0 +1,21 @@
+body{
+  color: black;
+  background-color: #C49A3A ;
+  text-align: justify;
+    background-image: url("Porteur d'Elégance.jpg");
+    background-size: cover; /* l'image remplit tout */
+    height: 250px;
+}
+img{
+  width: 350px; height:300px ;
+}
+footer{
+  text-align:center;
+  background-color: skyblue ;
+}
+p{
+  text-align: center;
+}
+h1{
+  text-align: center;
+}
